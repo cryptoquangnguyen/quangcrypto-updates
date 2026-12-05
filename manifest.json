@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
-  "url": "quangcrypto-1.3.0.bundle",
-  "sha256": "b68ba629f11d69ac5f64832df7f8482daf62e5daeb71377bdba331b3147a9672",
-  "notes": "1.3.0: trang Quy tắc trong Hệ thống; khung nhiều phương thức quyết định (tham khảo). Tín hiệu chính vẫn luật 4 lọc.",
-  "publishedAt": "2026-12-04T05:44:57.484Z"
+  "version": "1.4.0",
+  "url": "quangcrypto-1.4.0.bundle",
+  "sha256": "fed9108779072619315f9b9487196891e33fa7d07fdd55c49b3c6cbdd4793ded",
+  "notes": "1.4.0: trang mới Buy SPOT - Long Swing (đếm sóng Elliott 4H/1D + lọc khung 1D/1W, vùng mua, DCA, SL/TP, Áp dụng vị thế giấy; chỉ gợi ý). Sửa lỗi trang Quy tắc không mở được.",
+  "publishedAt": "2026-12-05T16:40:35.974Z"
 }
